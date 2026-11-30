@@ -34,11 +34,11 @@
 
 <div align="center">
 
-<img height="165" src="https://kwun-stats-knc-s-projects.vercel.app/api?username=KwunNChen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&commits_year=2026&cache_bust=1" alt="GitHub stats" />
+<img height="165" src="https://kwun-stats-knc-s-projects.vercel.app/api?username=BerkeleyDataGuy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&commits_year=2026&cache_bust=1" alt="GitHub stats" />
 
-<img src="https://streak-stats.demolab.com?user=KwunNChen&theme=tokyonight&hide_border=true&cache_bust=5" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=BerkeleyDataGuy&theme=tokyonight&hide_border=true&cache_bust=5" alt="GitHub streak" />
 
-<img src="https://kwun-trophy-knc-s-projects.vercel.app/?username=KwunNChen&theme=tokyonight&no-frame=true&column=7&margin-w=8&rank=-C,-%3F" alt="GitHub trophies" />
+<img src="https://kwun-trophy-knc-s-projects.vercel.app/?username=BerkeleyDataGuy&theme=tokyonight&no-frame=true&column=7&margin-w=8&rank=-C,-%3F" alt="GitHub trophies" />
 
 </div>
 
@@ -47,9 +47,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KwunNChen/KwunNChen/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KwunNChen/KwunNChen/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/KwunNChen/KwunNChen/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BerkeleyDataGuy/BerkeleyDataGuy/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BerkeleyDataGuy/BerkeleyDataGuy/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/BerkeleyDataGuy/BerkeleyDataGuy/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </picture>
 
 </div>
